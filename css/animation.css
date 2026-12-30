@@ -1,0 +1,325 @@
+﻿/* Shared controls and motion for the menu and all four decks. */
+:root {
+  --spring: cubic-bezier(0.2, 0.85, 0.3, 1.24);
+  --edge: color-mix(in srgb, var(--ink) 19%, var(--card));
+  --blue: #2369cf;
+  --green: #138153;
+  --red: #c54353;
+}
+body {
+  overflow-x: clip;
+}
+body main {
+  width: 100%;
+  max-width: 36rem;
+  min-width: 0;
+}
+main > * {
+  min-width: 0;
+}
+.home-link {
+  font-weight: 700;
+  padding: 8px 0;
+}
+body:not(.menu) h1 {
+  font-size: clamp(1.15rem, 5vw, 1.4rem);
+  letter-spacing: -0.035em;
+}
+body :is(button, select, .home-link, summary),
+.menu a {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+body button:not(.study-face),
+body select,
+.menu nav a {
+  --depth: var(--edge);
+  border: 1.5px solid var(--depth);
+  border-radius: 14px;
+  box-shadow: 0 4px 0 var(--depth);
+  min-height: 44px;
+  min-width: 0;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    translate 110ms var(--spring),
+    box-shadow 110ms ease,
+    filter 150ms;
+}
+body button:not(.study-face),
+body select {
+  padding: 9px 10px;
+  font-size: clamp(0.84rem, 3.65vw, 0.98rem);
+  word-break: keep-all;
+}
+body .row {
+  gap: 10px;
+  margin-block: 12px;
+}
+body .row > * {
+  flex: 1 1 auto;
+  max-width: 100%;
+}
+body .two {
+  gap: 10px;
+  margin-block: 13px;
+}
+body .review-actions {
+  gap: 10px;
+  margin-bottom: 6px;
+}
+body main:has(#part) {
+  display: block;
+}
+body #cat:only-of-type {
+  flex-basis: 100%;
+}
+body #part,
+body #sec {
+  flex: 1 1 45%;
+}
+body #weak {
+  flex-grow: 2;
+}
+body #reset {
+  width: 100%;
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+}
+body main > #reset {
+  margin-bottom: 14px;
+}
+body :is(#next, #say, button[aria-pressed="true"]),
+body button:is(#yes, #ok, #known, #again, #no),
+body .review-list button {
+  background: var(--fill, var(--blue));
+  color: white;
+  --depth: color-mix(in srgb, var(--fill, var(--blue)) 72%, black);
+}
+body :is(#yes, #ok, #known),
+body .review-list button {
+  --fill: var(--green);
+}
+body :is(#again, #no) {
+  --fill: var(--red);
+}
+body button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+@media (hover: hover) {
+  body button:enabled:hover,
+  .menu nav a:hover {
+    filter: brightness(1.055);
+    translate: 0 -1px;
+  }
+  .menu a:hover::after {
+    transform: translateX(4px);
+  }
+}
+body button:enabled:not(.study-face):active,
+.menu nav a:active,
+body select:active {
+  translate: 0 4px;
+  box-shadow: 0 0 0 var(--depth);
+  transition-duration: 65ms;
+}
+body :is(a, button, select, summary):focus-visible {
+  outline: 3px solid #549cff;
+  outline-offset: 4px;
+}
+.menu nav {
+  gap: 18px;
+}
+.menu nav a {
+  border-radius: 20px;
+  padding: 20px;
+  border-inline-start: 6px solid var(--stripe, #168464);
+}
+.menu nav a:nth-child(2) {
+  --stripe: #4386ea;
+  --delay: 55ms;
+}
+.menu nav a:nth-child(3) {
+  --stripe: #a37be6;
+  --delay: 110ms;
+}
+.menu nav a:nth-child(4) {
+  --stripe: #e99527;
+  --delay: 165ms;
+}
+.menu nav a::after {
+  color: var(--stripe, var(--accent));
+  transition: transform 0.18s ease;
+}
+.menu nav a:hover {
+  outline: none;
+}
+.menu nav a:focus-visible {
+  outline: 3px solid var(--accent);
+}
+.meter {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 12px 0 6px;
+  font-size: 0.82rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.meter-track {
+  height: 12px;
+  border-radius: 20px;
+  flex: 1;
+  background: var(--edge);
+  overflow: hidden;
+}
+.meter-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(#49d99c, #1ca671);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+#stat,
+#count,
+#pos {
+  font-size: 0.86rem;
+  margin: 8px 0;
+  line-height: 1.5;
+}
+.stage {
+  position: relative;
+  isolation: isolate;
+  margin-bottom: 16px;
+}
+body main .stage .study-face {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: clamp(210px, 34svh, 310px);
+  text-align: center;
+  border: 2px solid var(--edge);
+  border-radius: 24px;
+  padding: clamp(16px, 5vw, 28px);
+  box-shadow:
+    0 6px 0 var(--edge),
+    0 12px 24px #1429450a;
+  font-size: clamp(1.18rem, 5.6vw, 1.52rem);
+  line-height: 1.48;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+  backface-visibility: hidden;
+}
+.stage .study-face:active {
+  translate: 0 2px;
+}
+body main .stage .study-face small {
+  margin: 0;
+  font-weight: 500;
+  font-size: 0.84rem;
+}
+body main .stage .study-face.answer {
+  background: color-mix(in srgb, #ffc928 19%, var(--card));
+  border-color: color-mix(in srgb, #e7ab12 65%, var(--card));
+}
+.stage .departing {
+  position: absolute;
+  inset: 0 0 auto;
+  pointer-events: none;
+  z-index: 1;
+}
+.feedback {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  pointer-events: none;
+  background: var(--green);
+  color: white;
+  padding: 6px 12px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  border-radius: 20px;
+}
+.feedback.retry {
+  background: var(--red);
+}
+.review-list li {
+  border-radius: 12px;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .menu nav a,
+  .review-list li:nth-child(-n + 8) {
+    animation: arrive 0.31s var(--spring) var(--delay, 0ms) backwards;
+  }
+  main > h1 {
+    animation: arrive 0.25s ease-out;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body *,
+  body *::after {
+    transition: none !important;
+    animation: none !important;
+    translate: none !important;
+  }
+}
+
+.menu {
+  --edge: color-mix(in srgb, var(--ink) 15%, var(--card));
+}
+.menu h1 {
+  text-wrap: balance;
+  word-break: keep-all;
+  letter-spacing: -0.045em;
+}
+.menu nav a span {
+  line-height: 1.5;
+  word-break: keep-all;
+  text-wrap: pretty;
+}
+body .row:has(#weak) {
+  display: grid;
+  grid-template-columns: 1fr 1.55fr 1fr;
+  gap: 7px;
+}
+body .row:has(#weak) button {
+  padding-inline: 4px;
+  line-height: 1.4;
+}
+body .row:has(#reset) #reset {
+  width: auto;
+}
+body .stage .study-face small {
+  color: var(--sub, var(--mute));
+}
+body .stage .study-face:disabled {
+  opacity: 1;
+}
+
+@media (max-width: 380px) {
+  .menu main {
+    padding-top: 7vh;
+  }
+  .menu nav a {
+    padding: 16px;
+  }
+  .menu nav a span {
+    font-size: 13px;
+  }
+}

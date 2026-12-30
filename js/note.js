@@ -32,7 +32,19 @@ startStudy("note", (cards, { known, missed, save }) => {
     save,
     build,
   );
-  function show() {
+  const show = studyMotion(
+    render,
+    () => ({
+      current: deck[i],
+      flipped: flip,
+      scope: inPart().filter(
+        (c) => !$("sec").value || c.category === $("sec").value,
+      ),
+      list: false,
+    }),
+    known,
+  );
+  function render() {
     refreshReview();
     const c = deck[i];
     $("dir").textContent = ko ? "한글 → 영어" : "영어 → 한글";

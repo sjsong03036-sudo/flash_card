@@ -28,7 +28,12 @@ startStudy("card_part2", (cards, { known, missed, save }) => {
     save,
     load,
   );
-  function draw() {
+  const draw = studyMotion(
+    render,
+    () => ({ current: deck[i], flipped: back, scope: selected(), list: false }),
+    known,
+  );
+  function render() {
     refreshReview();
     $("dir").textContent = ko ? "한글 → 영어" : "영어 → 한글";
     const c = deck[i],

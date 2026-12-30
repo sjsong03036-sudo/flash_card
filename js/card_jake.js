@@ -24,7 +24,17 @@ startStudy("card_jake", (cards, { known, missed, save }) => {
     flip = false;
     draw();
   }
-  function draw() {
+  const draw = studyMotion(
+    render,
+    () => ({
+      current: deck[i],
+      flipped: flip,
+      scope: cards.filter(inCat),
+      list: mode === "list",
+    }),
+    known,
+  );
+  function render() {
     const w = weak();
     $("weak").textContent = "못 외운 것만 복습 (" + w.length + ")";
     for (const m of ["all", "weak", "list"])

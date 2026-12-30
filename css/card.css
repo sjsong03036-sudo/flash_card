@@ -82,7 +82,7 @@ select:focus-visible {
   margin: 0.9rem 0 0.4rem;
 }
 
-#card {
+.study-face {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -96,11 +96,11 @@ select:focus-visible {
   word-break: keep-all;
 }
 
-#card.flip {
+.study-face.flip {
   background: var(--back);
 }
 
-#card small {
+.study-face small {
   font-size: 0.85rem;
   color: var(--sub);
   margin-bottom: 0.8rem;

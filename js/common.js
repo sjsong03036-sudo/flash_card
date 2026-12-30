@@ -125,6 +125,10 @@ function renderWeakList(list, cards, complete) {
   }
   for (const card of cards) {
     const row = document.createElement("li");
+    row.style.setProperty(
+      "--delay",
+      Math.min(list.childElementCount, 7) * 35 + "ms",
+    );
     const text = document.createElement("div");
     const translation = document.createElement("small");
     const button = document.createElement("button");

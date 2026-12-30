@@ -26,7 +26,19 @@ startStudy("card", (cards, { known, missed, save }) => {
     save,
     build,
   );
-  function show() {
+  const show = studyMotion(
+    render,
+    () => ({
+      current: deck[i],
+      flipped: flip,
+      scope: cards.filter(
+        (c) => !$("cat").value || c.category === $("cat").value,
+      ),
+      list: false,
+    }),
+    known,
+  );
+  function render() {
     refreshReview();
     const c = deck[i],
       el = $("card");

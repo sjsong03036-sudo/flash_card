@@ -82,7 +82,7 @@ button[aria-pressed="true"] {
 .row > * {
   flex: 1;
 }
-#card {
+.study-face {
   width: 100%;
   min-height: 270px;
   font-size: 1.45rem;
@@ -125,7 +125,7 @@ li {
 .row > * {
   min-width: 0;
 }
-#card {
+.study-face {
   overflow-wrap: anywhere;
 }
 #ul button {

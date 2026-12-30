@@ -86,7 +86,7 @@ button[aria-pressed="true"],
   color: var(--on);
 }
 
-#card {
+.study-face {
   min-height: 300px;
   padding: 28px;
   border-radius: 16px;
@@ -96,7 +96,7 @@ button[aria-pressed="true"],
   border-top: 6px solid var(--hi);
 }
 
-#card small {
+.study-face small {
   display: block;
   font-size: 13px;
   color: var(--mute);

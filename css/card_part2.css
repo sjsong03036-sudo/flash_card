@@ -56,7 +56,7 @@ select {
   flex: 1;
 }
 
-#card {
+.study-face {
   width: 100%;
   min-height: 17rem;
   border: 0;
@@ -68,7 +68,7 @@ select {
   padding: 1.5rem;
 }
 
-#card small {
+.study-face small {
   display: block;
   font-size: 0.85rem;
   color: var(--sub);
