@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>토스 만능문장 50 플래시 카드</title>
+    <meta
+      name="claude:search"
+      content="토익스피킹 파트 3 만능문장 50개를 외우는 플래시 카드. 카드를 눌러 한국어와 영어를 뒤집고, 외운 카드와 다시 볼 카드를 나눈다. 주제별 선택, 섞기, 영어부터 보기를 할 수 있다."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/common.js"></script>
+    <link rel="stylesheet" href="css/card.css" />
+  </head>
+
+  <body>
+    <main>
+      <a class="home-link" href="index.html">← 학습 메뉴</a>
+
+      <h1>토스 만능문장 50</h1>
+      <div class="row">
+        <select id="cat" aria-label="주제"></select>
+        <button id="shuf">섞기</button>
+        <button id="dir" aria-pressed="false">영어부터</button>
+        <button id="only" aria-pressed="false">못 외운 것만</button>
+      </div>
+      <div id="count" aria-live="polite"></div>
+      <button id="card"></button>
+      <div class="two">
+        <button id="again">다시 볼래요</button
+        ><button id="known">외웠어요</button>
+      </div>
+      <div class="two">
+        <button id="prev">이전</button><button id="next">다음</button>
+      </div>
+      <div class="row"><button id="reset">외운 기록 지우기</button></div>
+    </main>
+    <script src="js/card.js"></script>
+  </body>
+</html>

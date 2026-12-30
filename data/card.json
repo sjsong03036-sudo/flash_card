@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "part": 3,
+    "category": "스트레스·돈·시간",
+    "ko": "이것은 나의 스트레스를 풀어 준다. 나는 요즘 스트레스를 많이 받았다. 그래서 이것이 필요하다.",
+    "en": "It relieves my stress. I’m stressed out these days. So, I need this."
+  },
+  {
+    "id": 2,
+    "part": 3,
+    "category": "스트레스·돈·시간",
+    "ko": "이것은 더 싸서 돈을 절약할 수 있다.",
+    "en": "It’s cheaper, so I can save money."
+  },
+  {
+    "id": 3,
+    "part": 3,
+    "category": "스트레스·돈·시간",
+    "ko": "가격이 합리적이다.",
+    "en": "The price is reasonable."
+  },
+  {
+    "id": 4,
+    "part": 3,
+    "category": "스트레스·돈·시간",
+    "ko": "이것은 더 빨라서 시간을 절약할 수 있다.",
+    "en": "It’s faster, so I can save time."
+  },
+  {
+    "id": 5,
+    "part": 3,
+    "category": "정보·소통",
+    "ko": "나는 친구들에게서 많은 유용한 정보를 얻을 수 있다.",
+    "en": "I can get a lot of useful information from my friends."
+  },
+  {
+    "id": 6,
+    "part": 3,
+    "category": "정보·소통",
+    "ko": "나는 책에서 많은 유용한 정보를 얻을 수 있다.",
+    "en": "I can get a lot of useful information from books."
+  },
+  {
+    "id": 7,
+    "part": 3,
+    "category": "정보·소통",
+    "ko": "나는 인터넷에서 많은 유용한 정보를 얻을 수 있다.",
+    "en": "I can get a lot of useful information on the Internet."
+  },
+  {
+    "id": 8,
+    "part": 3,
+    "category": "정보·소통",
+    "ko": "이것은 더 믿을 만해서 정보가 더 신뢰가 간다.",
+    "en": "It’s more reliable, so the information is more trustworthy."
+  },
+  {
+    "id": 9,
+    "part": 3,
+    "category": "정보·소통",
+    "ko": "나는 정보를 언제 어디서나 내 스마트폰으로 얻을 수 있다.",
+    "en": "I can get information anytime anywhere on my smartphone."
+  },
+  {
+    "id": 10,
+    "part": 3,
+    "category": "정보·소통",
+    "ko": "이것은 더 개인적이고 더 밀접한 인간관계를 쌓을 수 있다.",
+    "en": "It is more personal, and builds a closer relationship."
+  },
+  {
+    "id": 11,
+    "part": 3,
+    "category": "정보·소통",
+    "ko": "이것은 오해를 덜 불러일으킨다.",
+    "en": "It causes less misunderstanding."
+  },
+  {
+    "id": 12,
+    "part": 3,
+    "category": "좋아하는 것·장소",
+    "ko": "이것은 내가 가장 좋아하는 일이다.",
+    "en": "It’s my favorite thing to do."
+  },
+  {
+    "id": 13,
+    "part": 3,
+    "category": "좋아하는 것·장소",
+    "ko": "이것은 나를 행복하게 해주고, 나는 걱정 근심을 잊을 수 있다.",
+    "en": "It makes me happy, and I can forget about my worries."
+  },
+  {
+    "id": 14,
+    "part": 3,
+    "category": "좋아하는 것·장소",
+    "ko": "이것은 좋은 시설을 가지고 있다.",
+    "en": "It has great facilities."
+  },
+  {
+    "id": 15,
+    "part": 3,
+    "category": "좋아하는 것·장소",
+    "ko": "이곳은 인기 있는 곳이라 사람들이 좋아한다.",
+    "en": "It’s a well-liked place so people love it."
+  },
+  {
+    "id": 16,
+    "part": 3,
+    "category": "예산·시간 부족",
+    "ko": "나는 학생이라 예산이 빠듯하다.",
+    "en": "I’m a student so my budget is tight."
+  },
+  {
+    "id": 17,
+    "part": 3,
+    "category": "예산·시간 부족",
+    "ko": "나는 비싼 것을 살 여유가 없다.",
+    "en": "I can’t afford to buy expensive things."
+  },
+  {
+    "id": 18,
+    "part": 3,
+    "category": "예산·시간 부족",
+    "ko": "나는 그것에 지나치게 많은 돈을 쓰고 싶지 않다.",
+    "en": "I don’t want to waste too much money on that."
+  },
+  {
+    "id": 19,
+    "part": 3,
+    "category": "예산·시간 부족",
+    "ko": "이것은 돈 낭비다.",
+    "en": "It’s a waste of money."
+  },
+  {
+    "id": 20,
+    "part": 3,
+    "category": "예산·시간 부족",
+    "ko": "나는 학생이다. 그래서 학업에 바쁘다.",
+    "en": "I’m a student and I’m so busy with my school work."
+  },
+  {
+    "id": 21,
+    "part": 3,
+    "category": "예산·시간 부족",
+    "ko": "나는 시간이 많이 없다.",
+    "en": "I don’t have much time."
+  },
+  {
+    "id": 22,
+    "part": 3,
+    "category": "예산·시간 부족",
+    "ko": "나는 그것에 지나치게 많은 시간을 낭비하기 싫다.",
+    "en": "I don’t want to waste too much time on that."
+  },
+  {
+    "id": 23,
+    "part": 3,
+    "category": "예산·시간 부족",
+    "ko": "이것은 시간 낭비다.",
+    "en": "It’s a waste of time."
+  },
+  {
+    "id": 24,
+    "part": 3,
+    "category": "같이·혼자·집",
+    "ko": "이것은 더 재밌고 즐거움을 줘서 나는 지루해지지 않는다.",
+    "en": "It’s more fun and entertaining, so I don’t get bored."
+  },
+  {
+    "id": 25,
+    "part": 3,
+    "category": "같이·혼자·집",
+    "ko": "나는 같이 하는 것이 더 재미있다고 생각한다.",
+    "en": "I think it’s more fun to do things in a group."
+  },
+  {
+    "id": 26,
+    "part": 3,
+    "category": "같이·혼자·집",
+    "ko": "나는 새로운 사람을 만날 수 있고 친구를 만들 수 있다.",
+    "en": "I can meet new people and make friends."
+  },
+  {
+    "id": 27,
+    "part": 3,
+    "category": "같이·혼자·집",
+    "ko": "나는 더 편안함을 느끼고 더 잘 집중할 수 있다.",
+    "en": "I feel more comfortable and I can focus better."
+  },
+  {
+    "id": 28,
+    "part": 3,
+    "category": "같이·혼자·집",
+    "ko": "나는 다른 사람들을 기다리느라 시간을 낭비할 필요가 없다.",
+    "en": "I don’t have to waste time waiting for other people."
+  },
+  {
+    "id": 29,
+    "part": 3,
+    "category": "같이·혼자·집",
+    "ko": "나는 집에서 더 편안함을 느낀다.",
+    "en": "I feel more comfortable at home."
+  },
+  {
+    "id": 30,
+    "part": 3,
+    "category": "같이·혼자·집",
+    "ko": "나는 밖에 나가느라 시간을 낭비할 필요가 없기 때문에 시간을 절약할 수 있다.",
+    "en": "I can save time because I don’t have to waste time going out."
+  },
+  {
+    "id": 31,
+    "part": 3,
+    "category": "새것·필요·경험",
+    "ko": "그것들은 너무 오래되어서 새로운 것이 생기면 좋을 것 같다.",
+    "en": "They are too old so I think it’s good to have new ones."
+  },
+  {
+    "id": 32,
+    "part": 3,
+    "category": "새것·필요·경험",
+    "ko": "그것들은 너무 구식이어서 새로운 것이 있으면 더 나을 것 같다.",
+    "en": "They are too outdated so I think it’s good to have new ones."
+  },
+  {
+    "id": 33,
+    "part": 3,
+    "category": "새것·필요·경험",
+    "ko": "여기에 더 많은 가게가 있다면 더 편리할 것이다.",
+    "en": "If we had more stores here, it would be more convenient."
+  },
+  {
+    "id": 34,
+    "part": 3,
+    "category": "새것·필요·경험",
+    "ko": "이것은 나에게 매우 필요한 것이다.",
+    "en": "It’s very necessary for me."
+  },
+  {
+    "id": 35,
+    "part": 3,
+    "category": "새것·필요·경험",
+    "ko": "나는 그것을 자주 이용한다.",
+    "en": "I frequently use it."
+  },
+  {
+    "id": 36,
+    "part": 3,
+    "category": "새것·필요·경험",
+    "ko": "이것은 나를 행복하게 해주고, 나는 좋은 경험을 할 수 있다.",
+    "en": "It makes me happy and I can have a great experience."
+  },
+  {
+    "id": 37,
+    "part": 3,
+    "category": "새것·필요·경험",
+    "ko": "그들은 행복한 분위기와 기분 좋은 경험을 제공한다.",
+    "en": "They provide a happy environment and a pleasant experience."
+  },
+  {
+    "id": 38,
+    "part": 3,
+    "category": "새것·필요·경험",
+    "ko": "이것은 더 믿을 만해서 나는 그 제품을 신뢰할 수 있다.",
+    "en": "It’s more reliable and I can trust the product."
+  },
+  {
+    "id": 39,
+    "part": 3,
+    "category": "새것·필요·경험",
+    "ko": "이것은 인기 있는 아이템이라 사람들이 좋아할 것이다.",
+    "en": "It’s a popular item so people will love it."
+  },
+  {
+    "id": 40,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "이것은 의미가 깊다. (선물)",
+    "en": "It has sentimental value."
+  },
+  {
+    "id": 41,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "나는 새로운 것을 시도해 보는 것을 좋아한다.",
+    "en": "I like to try new things."
+  },
+  {
+    "id": 42,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "이것은 좋은 선물이다.",
+    "en": "It’s a good gift."
+  },
+  {
+    "id": 43,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "이것은 내 일상의 일부이다.",
+    "en": "It’s part of my routine."
+  },
+  {
+    "id": 44,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "이것은 내 습관이다.",
+    "en": "It’s my habit."
+  },
+  {
+    "id": 45,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "난 그것이 정말 좋았었다.",
+    "en": "I really liked it."
+  },
+  {
+    "id": 46,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "그것은 훌륭했다. (great)",
+    "en": "It was great."
+  },
+  {
+    "id": 47,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "그것은 매우 근사했다. (awesome)",
+    "en": "It was awesome."
+  },
+  {
+    "id": 48,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "이것은 더 싸고 빠르다.",
+    "en": "It’s cheaper and faster."
+  },
+  {
+    "id": 49,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "이것은 매우 편리하고 유용하다.",
+    "en": "It’s very convenient and useful."
+  },
+  {
+    "id": 50,
+    "part": 3,
+    "category": "선물·일상·장점",
+    "ko": "이것은 나에게 매우 도움이 된다.",
+    "en": "It’s very helpful for me."
+  }
+]

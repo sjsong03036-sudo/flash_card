@@ -1,0 +1,34 @@
+<!doctype html>
+<meta charset="utf-8" />
+<meta
+  name="viewport"
+  content="width=device-width,initial-scale=1,viewport-fit=cover"
+/>
+<title>토스 만능노트 플래시 카드</title>
+<meta
+  name="claude:search"
+  content="토익스피킹 만능문장 플래시 카드. 파트와 주제를 골라 카드를 넘기며 한글과 영어 문장을 외우고, 외운 카드를 표시한다."
+/>
+<link rel="stylesheet" href="css/style.css" />
+<script src="js/common.js"></script>
+<link rel="stylesheet" href="css/note.css" />
+<main>
+  <a class="home-link" href="index.html">← 학습 메뉴</a>
+  <h1>토스 만능노트 플래시 카드</h1>
+  <div class="row">
+    <select id="part" aria-label="파트"></select
+    ><select id="sec" aria-label="주제"></select>
+  </div>
+  <div class="row">
+    <button id="dir"></button><button id="mix">섞기</button
+    ><button id="hide" aria-pressed="false">외운 카드 빼기</button>
+  </div>
+  <div id="count" aria-live="polite"></div>
+  <button id="card"></button>
+  <div class="row">
+    <button id="prev">이전</button><button id="ok">외웠어요</button
+    ><button id="next">다음</button>
+  </div>
+  <button id="reset">외운 표시 모두 지우기</button>
+</main>
+<script src="js/note.js"></script>
