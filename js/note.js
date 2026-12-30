@@ -1,4 +1,4 @@
-startStudy("note", (cards, { known, save }) => {
+startStudy("note", (cards, { known, missed, save }) => {
   let deck = [],
     i = 0,
     flip = false,
@@ -23,7 +23,17 @@ startStudy("note", (cards, { known, save }) => {
     flip = false;
     show();
   }
+  const refreshReview = bindReview(
+    () => deck[i],
+    () =>
+      inPart().filter((c) => !$("sec").value || c.category === $("sec").value),
+    known,
+    missed,
+    save,
+    build,
+  );
   function show() {
+    refreshReview();
     const c = deck[i];
     $("dir").textContent = ko ? "한글 → 영어" : "영어 → 한글";
     $("count").textContent =
@@ -91,6 +101,13 @@ startStudy("note", (cards, { known, save }) => {
     e.target.setAttribute("aria-pressed", hide);
     build();
   };
+  $("again").onclick = () => {
+    if (!deck[i]) return;
+    known.delete(deck[i].id);
+    missed.add(deck[i].id);
+    save();
+    go(1);
+  };
   $("ok").onclick = () => {
     const c = deck[i];
     if (!c) return;
@@ -118,6 +135,7 @@ startStudy("note", (cards, { known, save }) => {
     sure = false;
     e.target.textContent = "외운 표시 모두 지우기";
     known.clear();
+    missed.clear();
     save();
     build();
   };

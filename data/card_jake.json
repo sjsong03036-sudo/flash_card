@@ -1,0 +1,3018 @@
+[
+  {
+    "id": 1,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "추가적인",
+    "en": "additional"
+  },
+  {
+    "id": 2,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "완료",
+    "en": "completion"
+  },
+  {
+    "id": 3,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "책임이 있는",
+    "en": "accountable"
+  },
+  {
+    "id": 4,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "종합적인",
+    "en": "comprehensive"
+  },
+  {
+    "id": 5,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "행정",
+    "en": "administration"
+  },
+  {
+    "id": 6,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "건설",
+    "en": "construction"
+  },
+  {
+    "id": 7,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "기념일",
+    "en": "anniversary"
+  },
+  {
+    "id": 8,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "오염",
+    "en": "contamination"
+  },
+  {
+    "id": 9,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "공지",
+    "en": "announcement"
+  },
+  {
+    "id": 10,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "현대적인",
+    "en": "contemporary"
+  },
+  {
+    "id": 11,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "가전제품",
+    "en": "appliance"
+  },
+  {
+    "id": 12,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "협력",
+    "en": "cooperation"
+  },
+  {
+    "id": 13,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "지원자",
+    "en": "applicant"
+  },
+  {
+    "id": 14,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "기업",
+    "en": "corporation"
+  },
+  {
+    "id": 15,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "약속",
+    "en": "appointment"
+  },
+  {
+    "id": 16,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "창의성",
+    "en": "creativity"
+  },
+  {
+    "id": 17,
+    "part": null,
+    "category": "단어",
+    "subcategory": "동",
+    "ko": "감사하다",
+    "en": "appreciate"
+  },
+  {
+    "id": 18,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "헌신적인",
+    "en": "dedicated"
+  },
+  {
+    "id": 19,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "준비",
+    "en": "arrangement"
+  },
+  {
+    "id": 20,
+    "part": null,
+    "category": "단어",
+    "subcategory": "부",
+    "ko": "분명히",
+    "en": "definitely"
+  },
+  {
+    "id": 21,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "평가",
+    "en": "assessment"
+  },
+  {
+    "id": 22,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "시연",
+    "en": "demonstration"
+  },
+  {
+    "id": 23,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "동료",
+    "en": "associate"
+  },
+  {
+    "id": 24,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "설명",
+    "en": "description"
+  },
+  {
+    "id": 25,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "모음",
+    "en": "assortment"
+  },
+  {
+    "id": 26,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "개발",
+    "en": "development"
+  },
+  {
+    "id": 27,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "이용 가능성",
+    "en": "availability"
+  },
+  {
+    "id": 28,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "두드러진",
+    "en": "distinguished"
+  },
+  {
+    "id": 29,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "인증",
+    "en": "certification"
+  },
+  {
+    "id": 30,
+    "part": null,
+    "category": "단어",
+    "subcategory": "부",
+    "ko": "효과적으로",
+    "en": "effectively"
+  },
+  {
+    "id": 31,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "축하",
+    "en": "celebration"
+  },
+  {
+    "id": 32,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "전기",
+    "en": "electricity"
+  },
+  {
+    "id": 33,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "위원",
+    "en": "commissioner"
+  },
+  {
+    "id": 34,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "전자제품",
+    "en": "electronics"
+  },
+  {
+    "id": 35,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "헌신",
+    "en": "commitment"
+  },
+  {
+    "id": 36,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "초등의",
+    "en": "elementary"
+  },
+  {
+    "id": 37,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "위원회",
+    "en": "committee"
+  },
+  {
+    "id": 38,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "격려",
+    "en": "encouragement"
+  },
+  {
+    "id": 39,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "의사소통",
+    "en": "communication"
+  },
+  {
+    "id": 40,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "환경의",
+    "en": "environmental"
+  },
+  {
+    "id": 41,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "경쟁",
+    "en": "competition"
+  },
+  {
+    "id": 42,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "임원",
+    "en": "executive"
+  },
+  {
+    "id": 43,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "경쟁적인",
+    "en": "competitive"
+  },
+  {
+    "id": 44,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "전시회",
+    "en": "exhibition"
+  },
+  {
+    "id": 45,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "경쟁자",
+    "en": "competitor"
+  },
+  {
+    "id": 46,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "경험",
+    "en": "experience"
+  },
+  {
+    "id": 47,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "경험이 많은",
+    "en": "experienced"
+  },
+  {
+    "id": 48,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "영양가 있는",
+    "en": "nutritious"
+  },
+  {
+    "id": 49,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "시설",
+    "en": "facilities"
+  },
+  {
+    "id": 50,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "유기농의",
+    "en": "organic"
+  },
+  {
+    "id": 51,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "세대",
+    "en": "generation"
+  },
+  {
+    "id": 52,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "조직",
+    "en": "organization"
+  },
+  {
+    "id": 53,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "정부",
+    "en": "government"
+  },
+  {
+    "id": 54,
+    "part": null,
+    "category": "단어",
+    "subcategory": "동",
+    "ko": "참여하다",
+    "en": "participate"
+  },
+  {
+    "id": 55,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "주택 소유자",
+    "en": "homeowner"
+  },
+  {
+    "id": 56,
+    "part": null,
+    "category": "단어",
+    "subcategory": "부",
+    "ko": "특히",
+    "en": "particularly"
+  },
+  {
+    "id": 57,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "신분증",
+    "en": "identification"
+  },
+  {
+    "id": 58,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "승객",
+    "en": "passenger"
+  },
+  {
+    "id": 59,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "중요성",
+    "en": "importance"
+  },
+  {
+    "id": 60,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "성격",
+    "en": "personality"
+  },
+  {
+    "id": 61,
+    "part": null,
+    "category": "단어",
+    "subcategory": "동",
+    "ko": "즉흥적으로 하다",
+    "en": "improvise"
+  },
+  {
+    "id": 62,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "사진 촬영",
+    "en": "photography"
+  },
+  {
+    "id": 63,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "부정확한",
+    "en": "inaccurate"
+  },
+  {
+    "id": 64,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "발표",
+    "en": "presentation"
+  },
+  {
+    "id": 65,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "불편함",
+    "en": "inconvenience"
+  },
+  {
+    "id": 66,
+    "part": null,
+    "category": "단어",
+    "subcategory": "부",
+    "ko": "이전에",
+    "en": "previously"
+  },
+  {
+    "id": 67,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "놀라운",
+    "en": "incredible"
+  },
+  {
+    "id": 68,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "전문가",
+    "en": "professional"
+  },
+  {
+    "id": 69,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "산업의",
+    "en": "industrial"
+  },
+  {
+    "id": 70,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "합리적인",
+    "en": "reasonable"
+  },
+  {
+    "id": 71,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "경험이 부족한",
+    "en": "inexperienced"
+  },
+  {
+    "id": 72,
+    "part": null,
+    "category": "단어",
+    "subcategory": "부",
+    "ko": "상관없이",
+    "en": "regardless"
+  },
+  {
+    "id": 73,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "정보",
+    "en": "information"
+  },
+  {
+    "id": 74,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "등록",
+    "en": "registration"
+  },
+  {
+    "id": 75,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "유익한",
+    "en": "informative"
+  },
+  {
+    "id": 76,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "보수, 수리",
+    "en": "renovation"
+  },
+  {
+    "id": 77,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "영감",
+    "en": "inspiration"
+  },
+  {
+    "id": 78,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "대표",
+    "en": "representative"
+  },
+  {
+    "id": 79,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "상호작용",
+    "en": "interaction"
+  },
+  {
+    "id": 80,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "거주용의",
+    "en": "residential"
+  },
+  {
+    "id": 81,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "중급의",
+    "en": "intermediate"
+  },
+  {
+    "id": 82,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "제한된",
+    "en": "restricted"
+  },
+  {
+    "id": 83,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "국제적인",
+    "en": "international"
+  },
+  {
+    "id": 84,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "과학적인",
+    "en": "scientific"
+  },
+  {
+    "id": 85,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "면접관",
+    "en": "interviewer"
+  },
+  {
+    "id": 86,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "전략",
+    "en": "strategy"
+  },
+  {
+    "id": 87,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "소개",
+    "en": "introduction"
+  },
+  {
+    "id": 88,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "구독",
+    "en": "subscription"
+  },
+  {
+    "id": 89,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "조경",
+    "en": "landscaping"
+  },
+  {
+    "id": 90,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "온도",
+    "en": "temperature"
+  },
+  {
+    "id": 91,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "잡지",
+    "en": "magazine"
+  },
+  {
+    "id": 92,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "이용할 수 없는",
+    "en": "unavailable"
+  },
+  {
+    "id": 93,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "유지보수",
+    "en": "maintenance"
+  },
+  {
+    "id": 94,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "유용성",
+    "en": "usefulness"
+  },
+  {
+    "id": 95,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "제조업",
+    "en": "manufacturing"
+  },
+  {
+    "id": 96,
+    "part": null,
+    "category": "단어",
+    "subcategory": "부",
+    "ko": "자발적으로",
+    "en": "voluntarily"
+  },
+  {
+    "id": 97,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "재료",
+    "en": "material"
+  },
+  {
+    "id": 98,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "황야",
+    "en": "wilderness"
+  },
+  {
+    "id": 99,
+    "part": null,
+    "category": "단어",
+    "subcategory": "명",
+    "ko": "상품",
+    "en": "merchandise"
+  },
+  {
+    "id": 100,
+    "part": null,
+    "category": "단어",
+    "subcategory": "형",
+    "ko": "마음씨가 따뜻한",
+    "en": "warmhearted"
+  },
+  {
+    "id": 101,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "창고에서",
+    "en": "in a warehouse"
+  },
+  {
+    "id": 102,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "강가에서",
+    "en": "at/by a riverside"
+  },
+  {
+    "id": 103,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "호숫가에서",
+    "en": "at/by a lakeside"
+  },
+  {
+    "id": 104,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "거리에서",
+    "en": "on the street"
+  },
+  {
+    "id": 105,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "번화가에서",
+    "en": "on a busy street"
+  },
+  {
+    "id": 106,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "해변에서",
+    "en": "on the beach"
+  },
+  {
+    "id": 107,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "복도에서",
+    "en": "in the hallway"
+  },
+  {
+    "id": 108,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "대학교 캠퍼스에서",
+    "en": "on a university campus"
+  },
+  {
+    "id": 109,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "광장에서",
+    "en": "in a square"
+  },
+  {
+    "id": 110,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "공장에서",
+    "en": "in a factory"
+  },
+  {
+    "id": 111,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "온실에서",
+    "en": "in a greenhouse"
+  },
+  {
+    "id": 112,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "회사 휴게실에서",
+    "en": "in a staff lounge"
+  },
+  {
+    "id": 113,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "작업 공방에서",
+    "en": "in a craft workshop"
+  },
+  {
+    "id": 114,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "농산물 시장에서",
+    "en": "at a farmer’s market"
+  },
+  {
+    "id": 115,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "수산물 시장에서",
+    "en": "at a fish market"
+  },
+  {
+    "id": 116,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "골목길에서",
+    "en": "in an alley"
+  },
+  {
+    "id": 117,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "운하에서",
+    "en": "at a canal"
+  },
+  {
+    "id": 118,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "세차장에서",
+    "en": "at a car wash"
+  },
+  {
+    "id": 119,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "휴게소에서",
+    "en": "at a service station"
+  },
+  {
+    "id": 120,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "자동차 정비소에서",
+    "en": "at an auto repair shop"
+  },
+  {
+    "id": 121,
+    "part": 2,
+    "category": "장소",
+    "subcategory": "사진 장소",
+    "ko": "벼룩시장에서",
+    "en": "at a flea market"
+  },
+  {
+    "id": 122,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "발표를 하다",
+    "en": "giving a presentation"
+  },
+  {
+    "id": 123,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "모니터를 쳐다보다",
+    "en": "looking at a monitor"
+  },
+  {
+    "id": 124,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "복사를 하다",
+    "en": "making a copy"
+  },
+  {
+    "id": 125,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "모니터를 가리키다",
+    "en": "pointing at a monitor"
+  },
+  {
+    "id": 126,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "서류를 읽다",
+    "en": "reading a document"
+  },
+  {
+    "id": 127,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "타자를 치다",
+    "en": "typing on a keyboard"
+  },
+  {
+    "id": 128,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "통화를 하다",
+    "en": "talking on the phone"
+  },
+  {
+    "id": 129,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "회의를 하다 (공식적인 자리)",
+    "en": "having a meeting"
+  },
+  {
+    "id": 130,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "논의를 하다 (공식/비공식 모두 가능)",
+    "en": "having a discussion"
+  },
+  {
+    "id": 131,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "상자를 나르다",
+    "en": "carrying a box"
+  },
+  {
+    "id": 132,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "화상 회의를 하다",
+    "en": "having a video conference"
+  },
+  {
+    "id": 133,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "노트북으로 일하다",
+    "en": "working on a laptop computer"
+  },
+  {
+    "id": 134,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "문서를 찾다",
+    "en": "looking for a document"
+  },
+  {
+    "id": 135,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "전원 코드를 꽂다",
+    "en": "plugging in a power cord"
+  },
+  {
+    "id": 136,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "사무실, 회의실",
+    "ko": "A의 말을 주의 깊게 듣다",
+    "en": "listening to A carefully"
+  },
+  {
+    "id": 137,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "사과를 봉투에 넣다",
+    "en": "putting an apple into a bag"
+  },
+  {
+    "id": 138,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "신용카드를 건네다",
+    "en": "handing over a credit card"
+  },
+  {
+    "id": 139,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "쇼핑 카트를 밀다",
+    "en": "pushing a shopping cart"
+  },
+  {
+    "id": 140,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "계산대에 서 있다",
+    "en": "standing at a checkout counter"
+  },
+  {
+    "id": 141,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "물건을 받다",
+    "en": "receiving an item"
+  },
+  {
+    "id": 142,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "계산을 하다",
+    "en": "checking out"
+  },
+  {
+    "id": 143,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "상품을 구경하다",
+    "en": "browsing products"
+  },
+  {
+    "id": 144,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "줄을 서다",
+    "en": "waiting in line"
+  },
+  {
+    "id": 145,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "바코드를 스캔하다",
+    "en": "scanning a barcode"
+  },
+  {
+    "id": 146,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "물건을 고르고 있다",
+    "en": "choosing items"
+  },
+  {
+    "id": 147,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "쇼핑 바구니를 들고 있다",
+    "en": "holding a shopping basket"
+  },
+  {
+    "id": 148,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "물건을 구매하고 있다",
+    "en": "purchasing items"
+  },
+  {
+    "id": 149,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "결제하고 있다",
+    "en": "paying for something"
+  },
+  {
+    "id": 150,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "A를 집어 들다",
+    "en": "picking up A"
+  },
+  {
+    "id": 151,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "매장",
+    "ko": "박스를 접다",
+    "en": "folding a box"
+  },
+  {
+    "id": 152,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "메뉴를 읽다",
+    "en": "reading a menu"
+  },
+  {
+    "id": 153,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "주문을 받다",
+    "en": "taking an order"
+  },
+  {
+    "id": 154,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "주문을 하다",
+    "en": "placing an order"
+  },
+  {
+    "id": 155,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "남자에게 메뉴판을 보여주다",
+    "en": "showing a menu to a man"
+  },
+  {
+    "id": 156,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "메뉴판을 건네다",
+    "en": "handing over a menu"
+  },
+  {
+    "id": 157,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "물을 따르다",
+    "en": "pouring water"
+  },
+  {
+    "id": 158,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "음식을 서빙하다",
+    "en": "serving food"
+  },
+  {
+    "id": 159,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "테이블에 앉아 있다",
+    "en": "sitting at a table"
+  },
+  {
+    "id": 160,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "차를 마시다",
+    "en": "having some tea"
+  },
+  {
+    "id": 161,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "테이블을 닦다",
+    "en": "wiping a table"
+  },
+  {
+    "id": 162,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "테이블을 준비하다",
+    "en": "setting up the table"
+  },
+  {
+    "id": 163,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "주스를 따르고 있다",
+    "en": "pouring some juice"
+  },
+  {
+    "id": 164,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "케이크을 자르고 있다",
+    "en": "cutting a cake"
+  },
+  {
+    "id": 165,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "숟가락으로 음식을 뜨고 있다",
+    "en": "scooping food with a spoon"
+  },
+  {
+    "id": 166,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "레스토랑, 카페",
+    "ko": "계산을 하다",
+    "en": "paying the bill"
+  },
+  {
+    "id": 167,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "화이트보드에 뭔가를 쓰다",
+    "en": "writing something on the whiteboard"
+  },
+  {
+    "id": 168,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "화이트보드를 지우다",
+    "en": "erasing the whiteboard"
+  },
+  {
+    "id": 169,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "어떤 내용을 설명하다",
+    "en": "explaining something"
+  },
+  {
+    "id": 170,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "수업을 진행하다",
+    "en": "teaching a class"
+  },
+  {
+    "id": 171,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "필기를 하다",
+    "en": "taking notes"
+  },
+  {
+    "id": 172,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "손을 들고 있다",
+    "en": "holding up their hands"
+  },
+  {
+    "id": 173,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "수업을 듣다",
+    "en": "taking a class"
+  },
+  {
+    "id": 174,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "실험을 하다",
+    "en": "doing an experiment"
+  },
+  {
+    "id": 175,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "집중하고 있다",
+    "en": "paying attention"
+  },
+  {
+    "id": 176,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "가방을 싸고 있다",
+    "en": "packing her bag"
+  },
+  {
+    "id": 177,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "학습지를 나눠주다",
+    "en": "passing out worksheets"
+  },
+  {
+    "id": 178,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "그림을 그리다",
+    "en": "drawing a picture"
+  },
+  {
+    "id": 179,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "가방에서 물건을 꺼내다",
+    "en": "taking something out of A’s bag"
+  },
+  {
+    "id": 180,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "페이지를 넘기다",
+    "en": "turning a page"
+  },
+  {
+    "id": 181,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "교실",
+    "ko": "단어에 밑줄을 긋다",
+    "en": "underlining a word"
+  },
+  {
+    "id": 182,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "녹색 신호를 기다리다",
+    "en": "waiting for a green light"
+  },
+  {
+    "id": 183,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "유모차를 밀다",
+    "en": "pushing a baby stroller"
+  },
+  {
+    "id": 184,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "그들 옆을 지나가다",
+    "en": "passing by them"
+  },
+  {
+    "id": 185,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "스쿠터를 타다",
+    "en": "riding a scooter"
+  },
+  {
+    "id": 186,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "거리에서 공연하다",
+    "en": "performing on the street"
+  },
+  {
+    "id": 187,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "공연을 준비하다",
+    "en": "preparing for a performance"
+  },
+  {
+    "id": 188,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "길을 건너다",
+    "en": "crossing the road"
+  },
+  {
+    "id": 189,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "거리를 걸어가다",
+    "en": "walking on the street"
+  },
+  {
+    "id": 190,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "인도를 따라 걷다",
+    "en": "walking along the sidewalk"
+  },
+  {
+    "id": 191,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "횡단보도에 서 있다",
+    "en": "standing at the crosswalk"
+  },
+  {
+    "id": 192,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "여행용 가방을 끌다",
+    "en": "pulling a suitcase"
+  },
+  {
+    "id": 193,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "건물에 들어가다",
+    "en": "entering the building"
+  },
+  {
+    "id": 194,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "버스에 올라타다",
+    "en": "getting on the bus"
+  },
+  {
+    "id": 195,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "택시에 타다",
+    "en": "getting in a taxi"
+  },
+  {
+    "id": 196,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "거리",
+    "ko": "신발끈을 묶고 있다",
+    "en": "tying A’s shoelaces"
+  },
+  {
+    "id": 197,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "도서관",
+    "ko": "책을 스캔하다",
+    "en": "scanning a book"
+  },
+  {
+    "id": 198,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "도서관",
+    "ko": "책을 잡으려고 손을 뻗다",
+    "en": "reaching for a book"
+  },
+  {
+    "id": 199,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "도서관",
+    "ko": "책장에서 책을 꺼내다",
+    "en": "taking a book from a bookshelf"
+  },
+  {
+    "id": 200,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "도서관",
+    "ko": "책장에 기대 있다",
+    "en": "leaning against a bookshelf"
+  },
+  {
+    "id": 201,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "도서관",
+    "ko": "노트북을 사용하다",
+    "en": "using a laptop"
+  },
+  {
+    "id": 202,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "도서관",
+    "ko": "책을 읽고 있다",
+    "en": "reading a book"
+  },
+  {
+    "id": 203,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "도서관",
+    "ko": "책을 훑어보다",
+    "en": "flipping through a book"
+  },
+  {
+    "id": 204,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "도서관",
+    "ko": "책을 대출하다",
+    "en": "checking out a book"
+  },
+  {
+    "id": 205,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "도서관",
+    "ko": "책을 반납하다",
+    "en": "returning a book"
+  },
+  {
+    "id": 206,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "에스컬레이터를 타다",
+    "en": "taking the escalator"
+  },
+  {
+    "id": 207,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "엘리베이터를 기다리다",
+    "en": "waiting for the elevator"
+  },
+  {
+    "id": 208,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "계단을 올라가다",
+    "en": "going up the stairs"
+  },
+  {
+    "id": 209,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "계단을 내려오다",
+    "en": "coming down the stairs"
+  },
+  {
+    "id": 210,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "가방에서 뭔가를 찾다",
+    "en": "looking for something in a bag"
+  },
+  {
+    "id": 211,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "머그잔을 들고 있다",
+    "en": "holding a mug"
+  },
+  {
+    "id": 212,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "악수를 하다",
+    "en": "shaking hands"
+  },
+  {
+    "id": 213,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "서로 이야기를 하다",
+    "en": "talking to each other"
+  },
+  {
+    "id": 214,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "함께 모여 있다",
+    "en": "be gathered together"
+  },
+  {
+    "id": 215,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "소책자를 정리하다",
+    "en": "organizing some brochures"
+  },
+  {
+    "id": 216,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "문을 향해 걸어가다",
+    "en": "walking toward the door"
+  },
+  {
+    "id": 217,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "라운지 & 로비",
+    "ko": "줄을 서 있다",
+    "en": "standing in line"
+  },
+  {
+    "id": 218,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "사진을 찍다",
+    "en": "taking a picture"
+  },
+  {
+    "id": 219,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "개를 산책시키다",
+    "en": "walking a dog"
+  },
+  {
+    "id": 220,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "악기를 연주하다",
+    "en": "playing musical instruments"
+  },
+  {
+    "id": 221,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "산책로를 따라 걷다",
+    "en": "walking along the trail"
+  },
+  {
+    "id": 222,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "벤치에 앉아 있다",
+    "en": "sitting on a bench"
+  },
+  {
+    "id": 223,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "조깅을 하다",
+    "en": "jogging"
+  },
+  {
+    "id": 224,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "산책하다",
+    "en": "taking a walk"
+  },
+  {
+    "id": 225,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "새들에게 먹이를 주다",
+    "en": "feeding birds"
+  },
+  {
+    "id": 226,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "타이어에 바람을 넣다",
+    "en": "putting air in the tire"
+  },
+  {
+    "id": 227,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "자전거에 올라타다",
+    "en": "getting on a bicycle"
+  },
+  {
+    "id": 228,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "말을 타다",
+    "en": "riding a horse"
+  },
+  {
+    "id": 229,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "포즈를 취하다",
+    "en": "posing for the picture"
+  },
+  {
+    "id": 230,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "아기를 안고 있다",
+    "en": "holding a baby"
+  },
+  {
+    "id": 231,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "스마트폰으로 촬영하다",
+    "en": "recording a video with a smartphone"
+  },
+  {
+    "id": 232,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "자전거를 밀고(끌고) 가다",
+    "en": "pushing a bike"
+  },
+  {
+    "id": 233,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "잔디에 앉아 있다",
+    "en": "sitting on the grass"
+  },
+  {
+    "id": 234,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "공원",
+    "ko": "소풍을 즐기다",
+    "en": "having a picnic"
+  },
+  {
+    "id": 235,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "물가",
+    "ko": "낚시를 하다",
+    "en": "fishing"
+  },
+  {
+    "id": 236,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "물가",
+    "ko": "물에서 수영을 하다",
+    "en": "swimming in the water"
+  },
+  {
+    "id": 237,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "물가",
+    "ko": "해변을 따라 걷다",
+    "en": "walking along the shore"
+  },
+  {
+    "id": 238,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "물가",
+    "ko": "배의 노를 젓다",
+    "en": "paddling the boat"
+  },
+  {
+    "id": 239,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "물가",
+    "ko": "보트를 타다",
+    "en": "riding in a boat"
+  },
+  {
+    "id": 240,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "물가",
+    "ko": "모래성을 쌓다",
+    "en": "building a sandcastle"
+  },
+  {
+    "id": 241,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "물가",
+    "ko": "물속에서 놀다",
+    "en": "playing in the water"
+  },
+  {
+    "id": 242,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "벽에 액자를 걸다",
+    "en": "hanging a frame on the wall"
+  },
+  {
+    "id": 243,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "뭔가를 요리하다",
+    "en": "cooking something"
+  },
+  {
+    "id": 244,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "방에서 나오다",
+    "en": "coming out of the room"
+  },
+  {
+    "id": 245,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "집 안으로 들어가다",
+    "en": "walking into the house"
+  },
+  {
+    "id": 246,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "소파에 앉아있다",
+    "en": "sitting on a sofa"
+  },
+  {
+    "id": 247,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "꽃에 물을 주다",
+    "en": "watering flowers"
+  },
+  {
+    "id": 248,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "셔츠를 다리다",
+    "en": "ironing a shirt"
+  },
+  {
+    "id": 249,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "벽에 못을 박다",
+    "en": "hammering a nail into the wall"
+  },
+  {
+    "id": 250,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "벽에 구멍을 뚫다",
+    "en": "drilling a hole in the wall"
+  },
+  {
+    "id": 251,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "설거지를 하다",
+    "en": "washing the dishes"
+  },
+  {
+    "id": 252,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "진공청소기로 바닥을 청소하다",
+    "en": "vacuuming the floor"
+  },
+  {
+    "id": 253,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "사다리 위에서 작업하다",
+    "en": "working on the ladder"
+  },
+  {
+    "id": 254,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "체스를 하다",
+    "en": "playing chess"
+  },
+  {
+    "id": 255,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "식물을 집 밖으로 가져가다",
+    "en": "taking out a plant"
+  },
+  {
+    "id": 256,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "음식을 준비하다",
+    "en": "preparing food"
+  },
+  {
+    "id": 257,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "바닥을 쓸고 있다",
+    "en": "sweeping the floor"
+  },
+  {
+    "id": 258,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "바닥을 대걸레로 닦다",
+    "en": "mopping the floor"
+  },
+  {
+    "id": 259,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "주방 조리대를 손으로 닦다",
+    "en": "wiping a kitchen counter"
+  },
+  {
+    "id": 260,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "화장을 하다",
+    "en": "putting on makeup"
+  },
+  {
+    "id": 261,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "벽을 페인트로 칠하다",
+    "en": "painting the wall"
+  },
+  {
+    "id": 262,
+    "part": 2,
+    "category": "동작",
+    "subcategory": "집",
+    "ko": "빨래를 세탁기에 넣다",
+    "en": "putting the laundry in the washing machine"
+  },
+  {
+    "id": 263,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 책에 필기를 할 수 있습니다.",
+    "en": "I can take notes in a book."
+  },
+  {
+    "id": 264,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 목적지에 빨리 도착할 수 있습니다.",
+    "en": "I can get to my destination quickly."
+  },
+  {
+    "id": 265,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 직접 옷을 입어볼 수 있습니다.",
+    "en": "I can try on clothes in person."
+  },
+  {
+    "id": 266,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 적은 비용으로 여행할 수 있습니다.",
+    "en": "I can travel at a low cost."
+  },
+  {
+    "id": 267,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 스마트폰으로 쇼핑을 할 수 있습니다.",
+    "en": "I can shop on my smartphone."
+  },
+  {
+    "id": 268,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 다양한 브랜드를 비교할 수 있습니다.",
+    "en": "I can compare various brands."
+  },
+  {
+    "id": 269,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 요리에 드는 시간을 절약할 수 있습니다.",
+    "en": "I can save time on cooking."
+  },
+  {
+    "id": 270,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 늦은 밤에도 운동할 수 있습니다.",
+    "en": "I can exercise late at night."
+  },
+  {
+    "id": 271,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 돈을 낭비하는 것을 피할 수 있습니다.",
+    "en": "I can avoid wasting money."
+  },
+  {
+    "id": 272,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 일을 제시간에 끝낼 수 있습니다.",
+    "en": "I can finish work in time."
+  },
+  {
+    "id": 273,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 무료로 책을 읽을 수 있습니다.",
+    "en": "I can read books for free."
+  },
+  {
+    "id": 274,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "저는 취향에 맞는 책을 고를 수 있습니다.",
+    "en": "I can choose books that suit my taste."
+  },
+  {
+    "id": 275,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 트레이너에게 도움을 받을 수 있습니다.",
+    "en": "We can get help from a trainer."
+  },
+  {
+    "id": 276,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 직장에서 인간관계를 넓힐 수 있습니다.",
+    "en": "We can expand our social network at work."
+  },
+  {
+    "id": 277,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 아름다운 야경을 즐길 수 있습니다.",
+    "en": "We can enjoy a beautiful night view."
+  },
+  {
+    "id": 278,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 시간과 장소에 상관없이 쇼핑할 수 있습니다.",
+    "en": "We can shop regardless of time and place."
+  },
+  {
+    "id": 279,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 조용한 분위기에서 책을 읽을 수 있습니다.",
+    "en": "We can read books in a quiet atmosphere."
+  },
+  {
+    "id": 280,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 인턴십 동안 실용적인 기술을 배울 수 있습니다.",
+    "en": "We can learn practical skills during internships."
+  },
+  {
+    "id": 281,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 편안한 환경에서 일할 수 있습니다.",
+    "en": "We can work in a comfortable environment."
+  },
+  {
+    "id": 282,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 음악을 더 편리하게 구매할 수 있습니다.",
+    "en": "We can buy music more conveniently."
+  },
+  {
+    "id": 283,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 운동 영상을 여러 번 볼 수 있습니다.",
+    "en": "We can watch exercise videos multiple times."
+  },
+  {
+    "id": 284,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 이메일을 반복해서 확인할 수 있습니다.",
+    "en": "We can check emails repeatedly."
+  },
+  {
+    "id": 285,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 직장에서 실수를 줄일 수 있습니다.",
+    "en": "We can reduce mistakes at work."
+  },
+  {
+    "id": 286,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 다양한 업무를 경험할 수 있습니다.",
+    "en": "We can experience a variety of tasks."
+  },
+  {
+    "id": 287,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 업무에 빠르게 적응할 수 있습니다.",
+    "en": "We can adapt to our work quickly."
+  },
+  {
+    "id": 288,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 재정적으로 안정된 삶을 살 수 있습니다.",
+    "en": "We can have a financially stable life."
+  },
+  {
+    "id": 289,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "우리는 다양한 현지 음식을 즐길 수 있습니다.",
+    "en": "We can enjoy various local foods."
+  },
+  {
+    "id": 290,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "그들은 다른 학생들로부터 동기부여를 받을 수 있습니다.",
+    "en": "They can be motivated by other students."
+  },
+  {
+    "id": 291,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "그들은 더 나은 수준의 교육을 받을 수 있습니다.",
+    "en": "They can have a higher quality of education."
+  },
+  {
+    "id": 292,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "그들은 좋은 공부 습관을 기를 수 있습니다.",
+    "en": "They can develop good study habits."
+  },
+  {
+    "id": 293,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "그들은 스마트폰으로 인해 산만해질 수 있습니다.",
+    "en": "They can be distracted by their smartphones."
+  },
+  {
+    "id": 294,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "학생들은 학교에서 많은 친구를 사귈 수 있습니다.",
+    "en": "Students can make many friends at school."
+  },
+  {
+    "id": 295,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "학생들은 공부에 쉽게 집중할 수 있습니다.",
+    "en": "Students can focus on their studies easily."
+  },
+  {
+    "id": 296,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "학생들이 자신의 적성을 발견할 수 있습니다.",
+    "en": "Students can find their aptitude."
+  },
+  {
+    "id": 297,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "학생들은 다양한 사회성을 배울 수 있습니다.",
+    "en": "Students can learn various social skills."
+  },
+  {
+    "id": 298,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "can + V",
+    "ko": "학생들은 공부로 인한 스트레스를 해소할 수 있습니다.",
+    "en": "Students can relieve stress from studies."
+  },
+  {
+    "id": 299,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "출퇴근(또는 통학)하는 것이 불편했습니다.",
+    "en": "It was inconvenient to commute."
+  },
+  {
+    "id": 300,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "다양한 브랜드를 비교하기 편리합니다.",
+    "en": "It is convenient to compare various brands."
+  },
+  {
+    "id": 301,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "규칙적으로 운동하는 것이 중요합니다.",
+    "en": "It is important to exercise regularly."
+  },
+  {
+    "id": 302,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "집에서는 공부에 집중하기 어렵습니다.",
+    "en": "It is difficult to focus on studying at home."
+  },
+  {
+    "id": 303,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "대도시에서는 취업 정보를 얻기가 쉽습니다.",
+    "en": "It is easy to get job information in a big city."
+  },
+  {
+    "id": 304,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "요즘 사업을 운영하는 것은 경쟁이 심합니다.",
+    "en": "It is competitive to run a business nowadays."
+  },
+  {
+    "id": 305,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "쇼핑 리스트를 작성해 두는 것은 유용합니다.",
+    "en": "It is useful to make a shopping list."
+  },
+  {
+    "id": 306,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "혼자 캠핑을 가는 것은 위험합니다.",
+    "en": "It is dangerous to go camping alone."
+  },
+  {
+    "id": 307,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "호텔 레스토랑에서 식사하는 것은 비쌉니다.",
+    "en": "It is expensive to eat at a hotel restaurant."
+  },
+  {
+    "id": 308,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "한국에서 대중교통을 이용하는 것은 저렴합니다.",
+    "en": "It is cheap to use public transportation in Korea."
+  },
+  {
+    "id": 309,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "친구들과 함께 쇼핑하는 것이 더 즐겁습니다.",
+    "en": "It is more fun to shop with my friends."
+  },
+  {
+    "id": 310,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "낯선 사람과 일하는 것은 불편합니다.",
+    "en": "It is uncomfortable to work with strangers."
+  },
+  {
+    "id": 311,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "It is + 형용사 + to 동사원형",
+    "ko": "투자에 대해 배우는 것은 도움이 됩니다.",
+    "en": "It is helpful to learn about investing."
+  },
+  {
+    "id": 312,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "There is (are) + 명사",
+    "ko": "제 고향에는 유명한 랜드마크가 없습니다.",
+    "en": "There is no famous landmark in my hometown."
+  },
+  {
+    "id": 313,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "There is (are) + 명사",
+    "ko": "요즘에는 학습을 위한 스마트폰 앱이 많습니다.",
+    "en": "There are many smartphone apps for learning."
+  },
+  {
+    "id": 314,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "There is (are) + 명사",
+    "ko": "백화점에는 많은 명품 브랜드가 있습니다.",
+    "en": "There are many luxury brands in department stores."
+  },
+  {
+    "id": 315,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "There is (are) + 명사",
+    "ko": "헬스장에는 많은 종류의 운동 기구가 있습니다.",
+    "en": "There are many kinds of exercise equipment in fitness centers."
+  },
+  {
+    "id": 316,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "There is (are) + 명사",
+    "ko": "유튜브에는 운동 영상이 많습니다.",
+    "en": "There are many exercise videos on YouTube."
+  },
+  {
+    "id": 317,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "There is (are) + 명사",
+    "ko": "거리에 차가 너무 많습니다.",
+    "en": "There are too many cars on the street."
+  },
+  {
+    "id": 318,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "There is (are) + 명사",
+    "ko": "집에는 집중을 방해하는 요소가 너무 많습니다.",
+    "en": "There are too many distractions at home."
+  },
+  {
+    "id": 319,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "There is (are) + 명사",
+    "ko": "우리 도시에는 자전거를 타는 사람이 많지 않습니다.",
+    "en": "There are not many bicycle riders in my city."
+  },
+  {
+    "id": 320,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "need to (should) + 동사원형",
+    "ko": "저는 더 건강한 식습관을 가져야 합니다.",
+    "en": "I need to have healthier eating habits."
+  },
+  {
+    "id": 321,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "need to (should) + 동사원형",
+    "ko": "저는 계속 외국어를 공부해야 합니다.",
+    "en": "I need to keep studying foreign languages."
+  },
+  {
+    "id": 322,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "need to (should) + 동사원형",
+    "ko": "저는 스마트폰을 덜 사용해야 합니다.",
+    "en": "I need to use my smartphone less."
+  },
+  {
+    "id": 323,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "need to (should) + 동사원형",
+    "ko": "저는 일찍 자야 합니다.",
+    "en": "I need to go to bed early."
+  },
+  {
+    "id": 324,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "need to (should) + 동사원형",
+    "ko": "우리는 종이와 플라스틱을 재활용해야 합니다.",
+    "en": "We should recycle paper and plastic."
+  },
+  {
+    "id": 325,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "need to (should) + 동사원형",
+    "ko": "우리는 직장에 늦지 말아야 합니다.",
+    "en": "We should not be late for work."
+  },
+  {
+    "id": 326,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "need to (should) + 동사원형",
+    "ko": "우리는 규칙적으로 운동해야 합니다.",
+    "en": "We should exercise regularly."
+  },
+  {
+    "id": 327,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "need to (should) + 동사원형",
+    "ko": "우리는 대중교통을 더 자주 이용해야 합니다.",
+    "en": "We should take public transportation more often."
+  },
+  {
+    "id": 328,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "우리는 여행 중에 서두르지 않아도 됩니다.",
+    "en": "We don’t have to hurry while traveling."
+  },
+  {
+    "id": 329,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "우리는 쇼핑을 하기 위해 돌아다니지 않아도 됩니다.",
+    "en": "We don’t have to walk around to go shopping."
+  },
+  {
+    "id": 330,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "우리는 통근에 시간을 낭비하지 않아도 됩니다.",
+    "en": "We don’t have to waste time commuting."
+  },
+  {
+    "id": 331,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "저는 층간 소음을 걱정할 필요가 없습니다.",
+    "en": "I don’t have to worry about noise between floors."
+  },
+  {
+    "id": 332,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "저는 은행에 직접 가지 않아도 됩니다.",
+    "en": "I don’t have to go to a bank in person."
+  },
+  {
+    "id": 333,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "저는 환승을 하지 않아도 됩니다.",
+    "en": "I don’t have to transfer."
+  },
+  {
+    "id": 334,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "저는 주말에 일을 하지 않아도 됩니다.",
+    "en": "I don’t have to work on weekends."
+  },
+  {
+    "id": 335,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "저는 영화를 선택하기 위해 다른 사람과 상의하지 않아도 됩니다.",
+    "en": "I don’t have to discuss with anyone to select a movie."
+  },
+  {
+    "id": 336,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "저는 식사 후에 설거지를 할 필요가 없습니다.",
+    "en": "I don’t have to do the dishes after having a meal."
+  },
+  {
+    "id": 337,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "저는 교통비에 많은 돈을 쓰지 않아도 됩니다.",
+    "en": "I don’t have to spend a lot of money on transportation costs."
+  },
+  {
+    "id": 338,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "don’t have to + 동사원형",
+    "ko": "저는 비싼 운동 장비를 구매할 필요가 없습니다.",
+    "en": "I don’t have to buy expensive exercise equipment."
+  },
+  {
+    "id": 339,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "be + interested in + 명사 / 동명사",
+    "ko": "저는 새로운 문화를 경험하는 데 관심이 있습니다.",
+    "en": "I’m interested in experiencing new cultures."
+  },
+  {
+    "id": 340,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "be + interested in + 명사 / 동명사",
+    "ko": "저는 악기 연주에 관심이 있습니다.",
+    "en": "I’m interested in playing musical instruments."
+  },
+  {
+    "id": 341,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "be + interested in + 명사 / 동명사",
+    "ko": "저는 인테리어 디자인에 관심이 많습니다.",
+    "en": "I’m very interested in interior design."
+  },
+  {
+    "id": 342,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "be + interested in + 명사 / 동명사",
+    "ko": "저는 캠핑에 관심이 없습니다.",
+    "en": "I’m not interested in camping."
+  },
+  {
+    "id": 343,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "be + interested in + 명사 / 동명사",
+    "ko": "저는 요리에 전혀 관심이 없습니다.",
+    "en": "I’m not interested in cooking at all."
+  },
+  {
+    "id": 344,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "be + interested in + 명사 / 동명사",
+    "ko": "저는 역사에 관심이 없었습니다.",
+    "en": "I was not interested in history."
+  },
+  {
+    "id": 345,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "be + interested in + 명사 / 동명사",
+    "ko": "저는 스타트업 회사에 별로 관심이 없었습니다.",
+    "en": "I was not very interested in startups."
+  },
+  {
+    "id": 346,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "like + 동명사",
+    "ko": "저는 책에 메모하는 것을 좋아합니다.",
+    "en": "I like taking notes in books."
+  },
+  {
+    "id": 347,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "like + 동명사",
+    "ko": "저는 강을 따라 걷는 것을 좋아합니다.",
+    "en": "I like walking along the river."
+  },
+  {
+    "id": 348,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "like + 동명사",
+    "ko": "저는 아침으로 빵을 먹는 것을 좋아합니다.",
+    "en": "I like having bread for breakfast."
+  },
+  {
+    "id": 349,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "like + 동명사",
+    "ko": "저는 혼자 여행하는 것을 좋아합니다.",
+    "en": "I like traveling alone."
+  },
+  {
+    "id": 350,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "like + 동명사",
+    "ko": "저는 일하면서 음악을 듣는 것을 좋아합니다.",
+    "en": "I like listening to music while working."
+  },
+  {
+    "id": 351,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "like + 동명사",
+    "ko": "저는 집에서 요리하는 것을 좋아하지 않습니다.",
+    "en": "I don’t like cooking at home."
+  },
+  {
+    "id": 352,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "like + 동명사",
+    "ko": "저는 매운 음식을 먹는 것을 좋아하지 않습니다.",
+    "en": "I don’t like eating spicy food."
+  },
+  {
+    "id": 353,
+    "part": null,
+    "category": "핵심 구문",
+    "subcategory": "like + 동명사",
+    "ko": "저는 아침에 공부하는 것을 좋아하지 않습니다.",
+    "en": "I don’t like studying in the morning."
+  },
+  {
+    "id": 354,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "세미나는 9월 25일에 그랜드뷰 호텔에서 개최될 것입니다.",
+    "en": "The seminar will be held on September 25th at The Grandview Hotel."
+  },
+  {
+    "id": 355,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "면접은 3월 10일 금요일에 진행되고 첫 번째 면접은 오전 9시에 시작합니다.",
+    "en": "The job interviews will be held on Friday, March 10th, and the first interview will start at 9 a.m."
+  },
+  {
+    "id": 356,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "요가 수업은 토요일 오후에 예정되어 있습니다.",
+    "en": "Yoga classes are scheduled for Saturday afternoon."
+  },
+  {
+    "id": 357,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "당신은 수요일 오전 11시에 보스턴을 출발할 예정입니다.",
+    "en": "You are scheduled to depart from Boston at 11 a.m."
+  },
+  {
+    "id": 358,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "오후 4시에 기후 변화에 대한 공개 토론회가 있을 것입니다.",
+    "en": "There will be a panel discussion at 4 p.m."
+  },
+  {
+    "id": 359,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "오후 1시에 로렌조 박사의 “과거로부터 배우기” 강연이 있을 예정입니다.",
+    "en": "There will be a lecture on “Learn from the Past” by Dr. Lorenzo at 1 p.m."
+  },
+  {
+    "id": 360,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "저녁식사 약속은 취소되었습니다.",
+    "en": "The dinner appointment has been canceled."
+  },
+  {
+    "id": 361,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "오후 1시 면접은 이미 취소되었습니다.",
+    "en": "The interview at 1 p.m. has already been canceled."
+  },
+  {
+    "id": 362,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "두 편의 기사가 예정되어 있습니다.",
+    "en": "There are two scheduled articles."
+  },
+  {
+    "id": 363,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "공통",
+    "ko": "두 가지 예정된 수업이 있습니다.",
+    "en": "There are two scheduled classes."
+  },
+  {
+    "id": 364,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "추천 문장",
+    "ko": "그것에 대해 걱정할 필요가 없습니다.",
+    "en": "You don’t need to worry about it."
+  },
+  {
+    "id": 365,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "추천 문장",
+    "ko": "그러실 필요 없습니다.",
+    "en": "That won’t be necessary."
+  },
+  {
+    "id": 366,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "프로그램 일정",
+    "ko": "에드워드 딘은 오후 2시에 “바이오 에너지”를 주제로 발표할 예정입니다.",
+    "en": "Edward Dean will give a presentation on “Bioenergy” at 2 p.m."
+  },
+  {
+    "id": 367,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "프로그램 일정",
+    "ko": "리사 존슨은 오후 2시부터 3시까지 “웹사이트 디자인” 워크숍을 진행할 예정입니다.",
+    "en": "Lisa Johnson will lead a workshop on “Website Design” from 2 to 3 p.m."
+  },
+  {
+    "id": 368,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "프로그램 일정",
+    "ko": "그 강의는 오전 10시에 윌리엄 애덤스로부터 진행될 것입니다.",
+    "en": "The lecture will be conducted by William Adams at 10 a.m."
+  },
+  {
+    "id": 369,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "프로그램 일정",
+    "ko": "“하이브리드 플라스틱”에 대한 발표가 오후 3시에 로버트 첸으로부터 진행될 예정입니다.",
+    "en": "A presentation on “Hybrid Plastics” will be conducted by Robert Chen at 3 p.m."
+  },
+  {
+    "id": 370,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "강의 일정",
+    "ko": "에밀리 카터는 오후 5시에 “요가 기초” 수업을 가르칠 것입니다.",
+    "en": "Emily Carter will teach a class on “Yoga Basics” at 5 p.m."
+  },
+  {
+    "id": 371,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "강의 일정",
+    "ko": "“요가 기초” 수업은 오후 5시에 에밀리 카터가 진행할 예정입니다.",
+    "en": "A class on “Yoga Basics” will be conducted by Emily Carter at 5 p.m."
+  },
+  {
+    "id": 372,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "강의 일정",
+    "ko": "매주 화요일에 “재무 기술” 수업을 들을 수 있습니다.",
+    "en": "You can take a class on “Financial Skills” on Tuesdays."
+  },
+  {
+    "id": 373,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "강의 일정",
+    "ko": "“재무 기술” 수업은 화요일에 예정되어 있습니다.",
+    "en": "A class on “Financial Skills” is scheduled on Tuesdays."
+  },
+  {
+    "id": 374,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "면접 일정",
+    "ko": "당신은 오전 9시에 소프트웨어 엔지니어 직책에 지원한 피터 칸과 면접을 진행할 예정입니다.",
+    "en": "You will interview Peter Khan for the Software Engineer position at 9 a.m."
+  },
+  {
+    "id": 375,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "면접 일정",
+    "ko": "오전 11시에 보안 컨설턴트 직책에 지원한 다우니 밀러와의 면접이 있을 예정입니다.",
+    "en": "There will be an interview with Downy Miller, who is applying for the Security Consultant position at 11 a.m."
+  },
+  {
+    "id": 376,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "개인 일정",
+    "ko": "당신은 오후 7시 30분에 패션 디자이너들과 회의를 할 예정입니다.",
+    "en": "You are having a meeting with fashion designers at 7:30 p.m."
+  },
+  {
+    "id": 377,
+    "part": 4,
+    "category": "Q8-10",
+    "subcategory": "개인 일정",
+    "ko": "당신은 오전 9시부터 오후 5시까지 유아 박람회에 참석할 예정입니다.",
+    "en": "You are scheduled to attend a baby expo from 9 a.m. to 5 p.m."
+  }
+]

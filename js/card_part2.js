@@ -1,4 +1,4 @@
-startStudy("card_part2", (cards, { known, save }) => {
+startStudy("card_part2", (cards, { known, missed, save }) => {
   const $ = (i) => document.getElementById(i);
   let deck = [],
     i = 0,
@@ -20,7 +20,16 @@ startStudy("card_part2", (cards, { known, save }) => {
     back = false;
     draw();
   }
+  const refreshReview = bindReview(
+    () => deck[i],
+    selected,
+    known,
+    missed,
+    save,
+    load,
+  );
   function draw() {
+    refreshReview();
     $("dir").textContent = ko ? "한글 → 영어" : "영어 → 한글";
     const c = deck[i],
       el = $("card");
@@ -44,7 +53,13 @@ startStudy("card_part2", (cards, { known, save }) => {
     draw();
   };
   $("prev").onclick = () => go(-1);
-  $("again").onclick = () => go(1);
+  $("next").onclick = () => go(1);
+  $("again").onclick = () => {
+    if (!deck[i]) return;
+    missed.add(deck[i].id);
+    save();
+    go(1);
+  };
   $("ok").onclick = () => {
     if (!deck.length) return;
     known.add(deck[i].id);
@@ -64,7 +79,10 @@ startStudy("card_part2", (cards, { known, save }) => {
     draw();
   };
   $("reset").onclick = () => {
-    selected().forEach((c) => known.delete(c.id));
+    selected().forEach((c) => {
+      known.delete(c.id);
+      missed.delete(c.id);
+    });
     save();
     load();
   };

@@ -2,7 +2,7 @@
 const path = require("node:path");
 const folder = path.join(__dirname, "../data");
 const decks = {};
-for (const name of ["card", "card_part2", "note"]) {
+for (const name of ["card", "card_part2", "note", "card_jake"]) {
   const cards = JSON.parse(
     fs.readFileSync(path.join(folder, name + ".json"), "utf8"),
   );
@@ -11,7 +11,8 @@ for (const name of ["card", "card_part2", "note"]) {
     if (
       !Number.isInteger(c.id) ||
       ids.has(c.id) ||
-      !Number.isInteger(c.part) ||
+      (c.part !== null && !Number.isInteger(c.part)) ||
+      (name === "card_jake" && !c.subcategory?.trim()) ||
       ![c.category, c.ko, c.en].every((x) => typeof x === "string" && x.trim())
     )
       throw Error(name + " invalid card " + c.id);

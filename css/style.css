@@ -99,3 +99,40 @@ main {
     color-scheme: dark;
   }
 }
+
+.review-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.review-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+  background: var(--card);
+  overflow-wrap: anywhere;
+}
+.review-list li + li {
+  margin-top: 4px;
+}
+.review-list small {
+  display: block;
+  margin-top: 4px;
+}
+.review-list button {
+  flex: 0 0 auto;
+}
+#review summary {
+  padding: 12px 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+.review-actions {
+  display: flex;
+  gap: 8px;
+}
+.review-actions button {
+  flex: 1;
+}

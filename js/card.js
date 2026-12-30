@@ -1,4 +1,4 @@
-startStudy("card", (cards, { known, save }) => {
+startStudy("card", (cards, { known, missed, save }) => {
   const cats = [...new Set(cards.map((c) => c.category))];
   const $ = (id) => document.getElementById(id);
   let deck = [],
@@ -18,7 +18,16 @@ startStudy("card", (cards, { known, save }) => {
     flip = false;
     show();
   }
+  const refreshReview = bindReview(
+    () => deck[i],
+    () => cards.filter((c) => !$("cat").value || c.category === $("cat").value),
+    known,
+    missed,
+    save,
+    build,
+  );
   function show() {
+    refreshReview();
     const c = deck[i],
       el = $("card");
     el.classList.toggle("flip", flip);
@@ -44,7 +53,11 @@ startStudy("card", (cards, { known, save }) => {
   function mark(ok) {
     const c = deck[i];
     if (!c) return;
-    ok ? known.add(c.id) : known.delete(c.id);
+    if (ok) known.add(c.id);
+    else {
+      known.delete(c.id);
+      missed.add(c.id);
+    }
     save();
     if (only && ok) {
       deck.splice(i, 1);
@@ -92,6 +105,7 @@ startStudy("card", (cards, { known, save }) => {
     armed = false;
     $("reset").textContent = "외운 기록 지우기";
     known.clear();
+    missed.clear();
     save();
     build();
   };

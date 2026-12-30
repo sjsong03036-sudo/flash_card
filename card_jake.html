@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover"
+  />
+  <title>제이크 토스 플래시카드</title>
+  <meta
+    name="claude:search"
+    content="토익스피킹 표현 플래시카드. 카드를 뒤집어 뜻과 영어를 확인하고, 외우지 못한 카드만 모아 보거나 다시 복습합니다."
+  />
+  <link rel="stylesheet" href="css/style.css" /><link
+    rel="stylesheet"
+    href="css/card_jake.css"
+  />
+  <body>
+    <main>
+      <a class="home-link" href="index.html">← 학습 메뉴</a>
+      <h1>제이크 토스 플래시카드</h1>
+      <div class="row">
+        <select id="cat" aria-label="범위"></select
+        ><select id="dir" aria-label="방향">
+          <option value="ko">한글 → 영어</option>
+          <option value="en">영어 → 한글</option>
+        </select>
+      </div>
+      <div class="row">
+        <button id="all">전체 카드</button><button id="weak"></button
+        ><button id="list">못 외운 목록</button>
+      </div>
+      <section id="study">
+        <div class="row"><small id="pos"></small></div>
+        <button id="card"></button>
+        <div class="row answers">
+          <button id="no">✗ 못 외웠어요</button
+          ><button id="yes">✓ 외웠어요</button>
+        </div>
+        <div class="row">
+          <button id="prev">이전</button><button id="say">발음 듣기</button
+          ><button id="mix">섞기</button><button id="next">다음</button>
+        </div>
+      </section>
+      <ul class="review-list" id="ul" hidden></ul>
+      <div class="row"><button id="reset">기록 초기화</button></div>
+    </main>
+    <script src="js/common.js"></script>
+    <script src="js/card_jake.js"></script>
+  </body>
+</html>

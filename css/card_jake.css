@@ -1,0 +1,133 @@
+:root {
+  --bg: #eef2f8;
+  --card: #fff;
+  --ink: #17233d;
+  --mute: #5d6a85;
+  --line: #cbd4e5;
+  --mark: #ffe45c;
+  --on: #17233d;
+  --onink: #fff;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111827;
+    --card: #1c2538;
+    --ink: #eef2fb;
+    --mute: #9daac6;
+    --line: #35425e;
+    --mark: #6d5c00;
+    --on: #eef2fb;
+    --onink: #111827;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111827;
+  --card: #1c2538;
+  --ink: #eef2fb;
+  --mute: #9daac6;
+  --line: #35425e;
+  --mark: #6d5c00;
+  --on: #eef2fb;
+  --onink: #111827;
+  color-scheme: dark;
+}
+:root {
+  box-sizing: border-box;
+  padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    16px/1.5 system-ui,
+    "Apple SD Gothic Neo",
+    sans-serif;
+  word-break: keep-all;
+}
+main {
+  max-width: 620px;
+  margin: auto;
+  padding: 16px;
+}
+h1 {
+  font-size: 1.25rem;
+  margin: 0 0 12px;
+}
+button,
+select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 12px;
+  cursor: pointer;
+}
+button[aria-pressed="true"] {
+  background: var(--on);
+  color: var(--onink);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.row > * {
+  flex: 1;
+}
+#card {
+  width: 100%;
+  min-height: 270px;
+  font-size: 1.45rem;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+small {
+  color: var(--mute);
+  font-size: 0.85rem;
+}
+mark {
+  background: var(--mark);
+  color: inherit;
+  padding: 0 4px;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+li {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+[hidden] {
+  display: none !important;
+}
+.answers {
+  margin-top: 10px;
+}
+.row > * {
+  min-width: 0;
+}
+#card {
+  overflow-wrap: anywhere;
+}
+#ul button {
+  flex-shrink: 0;
+}
